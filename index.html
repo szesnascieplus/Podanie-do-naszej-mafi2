@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilcza Krew | Rekrutacja</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 15px;
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 2px solid #a00000;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #e00000;
+    font-size: 38px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #aaa;
+}
+
+.section {
+    background: #151515;
+    border: 1px solid #333;
+    border-left: 3px solid #b00000;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #e00000;
+    font-size: 19px;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    background: #222;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: #b00000;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e00000;
+}
+
+.notice {
+    color: #aaa;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <h1>🐺 WILCZA KREW</h1>
+    <p class="subtitle">FORMULARZ REKRUTACYJNY</p>
+    <p>Dołącz do naszej rodziny.</p>
+</header>
+
+<form id="application">
+
+<div class="section">
+<h2>INFORMACJE PODSTAWOWE</h2>
+
+<label>1. Ile masz lat?</label>
+<input name="wiek" type="number" min="12" required>
+
+<label>2. Jaki jest Twój nick na Roblox?</label>
+<input name="roblox" required>
+
+<label>3. Jaki jest Twój nick na Discordzie?</label>
+<input name="discord" required>
+
+<label>4. Czy posiadasz sprawny mikrofon?</label>
+<select name="mikrofon" required>
+<option value="">Wybierz odpowiedź</option>
+<option>Tak</option>
+<option>Nie</option>
+</select>
+
+<label>5. Czy masz możliwość korzystania z VC na Discordzie?</label>
+<select name="vc_discord" required>
+<option value="">Wybierz odpowiedź</option>
+<option>Tak</option>
+<option>Nie</option>
+</select>
+
+<label>6. Czy masz możliwość korzystania z VC w Robloxie?</label>
+<select name="vc_roblox" required>
+<option value="">Wybierz odpowiedź</option>
+<option>Tak</option>
+<option>Nie</option>
+</select>
+
+<label>7. Ile czasu dziennie możesz poświęcić mafii?</label>
+<textarea name="czas" required></textarea>
+
+<label>8. Czy byłeś wcześniej w innej mafii?</label>
+<textarea name="doswiadczenie" required></textarea>
+
+<label>9. Dlaczego chcesz dołączyć do Wilczej Krwi?</label>
+<textarea name="powod" required></textarea>
+
+<label>10. Czy potrafisz współpracować z innymi?</label>
+<textarea name="wspolpraca" required></textarea>
+
+<label>11. Czy znasz zasady RP?</label>
+<textarea name="zasady" required></textarea>
+
+<label>12. Czy akceptujesz regulamin mafii?</label>
+<select name="regulamin" required>
+<option value="">Wybierz odpowiedź</option>
+<option>Tak</option>
+<option>Nie</option>
+</select>
+
+<label>13. Czy zgadzasz się na 3-dniowy okres próbny?</label>
+<select name="okres_probny" required>
+<option value="">Wybierz odpowiedź</option>
+<option>Tak</option>
+<option>Nie</option>
+</select>
+</div>
+
+<div class="section">
+<h2>ZNAJOMOŚĆ ROLEPLAY</h2>
+
+<label>14. Co oznacza skrót RDM?</label>
+<textarea name="rdm" required></textarea>
+
+<label>15. Co oznacza VDM?</label>
+<textarea name="vdm" required></textarea>
+
+<label>16. Czym jest FearRP?</label>
+<textarea name="fearrp" required></textarea>
+
+<label>17. Co oznacza PowerGaming?</label>
+<textarea name="powergaming" required></textarea>
+
+<label>18. Co zrobisz, jeśli podczas akcji RP ktoś złamie regulamin?</label>
+<textarea name="lamanie_regulaminu" required></textarea>
+</div>
+
+<div class="section">
+<h2>SYTUACJE I WSPÓŁPRACA</h2>
+
+<label>19. Co zrobisz, jeśli członek Wilczej Krwi będzie zagrożony, a na miejscu będziesz tylko Ty i on?</label>
+<textarea name="zagrozenie" required></textarea>
+
+<label>20. Co zrobisz, jeśli członek Twojej mafii złamie regulamin RP?</label>
+<textarea name="czlonek_lamie" required></textarea>
+
+<label>21. Co zrobisz, jeśli otrzymasz polecenie od wyższego rangą członka zarządu?</label>
+<textarea name="polecenie" required></textarea>
+
+<label>22. Jak zachowasz się, jeśli pokłócisz się z innym członkiem mafii?</label>
+<textarea name="klotnia" required></textarea>
+
+<label>23. Co zrobisz, jeśli podczas akcji stracisz kontakt z resztą grupy?</label>
+<textarea name="kontakt" required></textarea>
+
+<label>24. Czy jesteś w stanie zachować tajemnice i nie przekazywać informacji o mafii osobom spoza niej?</label>
+<textarea name="tajemnice" required></textarea>
+
+<label>25. Co jest ważniejsze: własne korzyści czy dobro całej Wilczej Krwi? Uzasadnij.</label>
+<textarea name="dobro" required></textarea>
+
+<label>26. Co zrobisz, jeśli zobaczysz, że nowy członek nie przestrzega zasad?</label>
+<textarea name="nowy_czlonek" required></textarea>
+
+<label>27. Dlaczego zarząd powinien zaufać właśnie Tobie?</label>
+<textarea name="zaufanie" required></textarea>
+
+<label>28. Jakie masz mocne strony, które mogą pomóc naszej mafii?</label>
+<textarea name="mocne_strony" required></textarea>
+</div>
+
+<div class="section">
+<h2>OŚWIADCZENIE</h2>
+<p>Potwierdzam, że podane przeze mnie informacje są prawdziwe.</p>
+
+<label>
+<input type="checkbox" name="potwierdzenie" required style="width:auto">
+ Akceptuję powyższe oświadczenie.
+</label>
+
+<button type="submit">🐺 WYŚLIJ PODANIE</button>
+
+<p class="notice">
+Wysłanie formularza nie oznacza automatycznego przyjęcia.
+Decyzję podejmuje zarząd Wilczej Krwi.
+</p>
+</div>
+
+</form>
+
+<footer>
+© WILCZA KREW | REKRUTACJA
+</footer>
+
+</div>
+
+<script>
+document.getElementById("application").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Formularz jest gotowy, ale wysyłanie do zarządu nie zostało jeszcze podłączone. Nie zamykaj strony ani nie wysyłaj danych, dopóki nie skonfigurujemy połączenia.");
+});
+</script>
+
+</body>
+</html>
